@@ -13,7 +13,7 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,java,cs,dotnet,laravel,python&theme=dark" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,postman,docker,aws,git,github,vscode,visualstudio,wordpress&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,postman,docker,aws,godot,git,github,vscode,visualstudio,wordpress&theme=dark" />
 </p>
 
 ---
