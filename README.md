@@ -13,7 +13,7 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,java,cs,dotnet,laravel,python&theme=dark" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,postman,docker,git,github,vscode,visualstudio,wordpress&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,postman,docker,aws,git,github,vscode,visualstudio,wordpress&theme=dark" />
 </p>
 
 ---
@@ -27,8 +27,8 @@
 
 ### Current Focus & Interests
 
-* Cybersecurity: Learning deep dive attack classifications, vulnerabilities, and digital defense. I also participated on CTF's and hackathons.
-* Literature: Avid reader of webnovels, light novels, and manhwa. Interested in talking in related series, recommendations are good too!!
+- Cybersecurity: Learning deep dive attack classifications, vulnerabilities, and digital defense. I also participated on CTF's and hackathons.
+- Literature: Avid reader of webnovels, light novels, and manhwa. Interested in talking in related series, recommendations are good too!!
 
 ---
 
@@ -53,7 +53,7 @@
 ---
 
 <div align="center">
-  <sub>Last Updated: September 2026 | Based in Quezon City & Caloocan City, Philippines.</sub>
+  <sub>Last Updated: December 2026 | Based in Quezon City & Caloocan City, Philippines.</sub>
   <br/>
   <img src="https://komarev.com/ghpvc/?username=Prince-Rim&color=FF2D20" alt="Profile views" />
 </div>
