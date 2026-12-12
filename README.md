@@ -35,6 +35,7 @@
 ### Stats & Social
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Prince-Rim&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prince-Rim&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
 </p>
 <p align="center">
   <img src="https://img.shields.io/github/followers/Prince-Rim?label=Followers&style=for-the-badge&color=FF2D20&logo=github&logoColor=white" alt="Followers" />
