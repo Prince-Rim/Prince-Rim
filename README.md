@@ -27,7 +27,7 @@
 
 ### Current Focus & Interests
 
-- Cybersecurity: Dabbles in deep dive attack classifications, vulnerabilities, and digital defense.
+- Cybersecurity & Development: Dabbles in deep dive attack classifications, vulnerabilities, and digital defense. Develops things I wanted for myself.
 - Literature: Avid reader of webnovels, light novels, and manhwa. Interested in talking in related series, recommendations are good too!!
 
 ---
