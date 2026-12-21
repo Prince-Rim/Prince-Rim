@@ -29,6 +29,7 @@
 
 - Cybersecurity & Development: Dabbles in deep dive attack classifications, vulnerabilities, and digital defense. Develops things I wanted for myself.
 - Literature: Avid reader of webnovels, light novels, and manhwa. Interested in talking in related series, recommendations are good too!!
+- Music listener: Listens to all kind of songs, mostly relatable and upbeat rythms.
 
 ---
 
