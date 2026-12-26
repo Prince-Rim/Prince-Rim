@@ -7,6 +7,7 @@
     <img src="./typing-cursor.svg" width="530" alt="Typing SVG" />
   </a>
 </p>
+<h4 align="center"><i>Check out my <a href="https://justinallenazucena.vercel.app/">portfolio</a> if you wanna see my projects, certificates, and what I've been up to.</i></h4>
 
 ---
 
@@ -29,7 +30,7 @@
 
 - Cybersecurity & Development: Dabbles in deep dive attack classifications, vulnerabilities, and digital defense. Develops things I wanted for myself.
 - Literature: Avid reader of webnovels, light novels, and manhwa. Interested in talking in related series, recommendations are good too!!
-- Music listener: Listens to all kind of songs, mostly relatable and upbeat rythms.
+- Music listener: Listens to all kind of songs, mostly relatable and upbeat rhythms.
 
 ---
 
@@ -45,12 +46,11 @@
 
 ### Let's Collaborate!
 <p align="center">
-<a href="mailto:azucenajustinallen@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/justin-allen-azucena-1093b2299/" target="blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://justinallenazucena.vercel.app/" target="blank"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:azucenajustinallen@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/justin-allen-azucena-1093b2299/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
-  
-<p align="center">PS: Inquiries and questions are always welcome, I'll try my best to answer in time when I'm available. You can also view my projects, and certificates on my portfolio under or just click the link on top or in my profile links. Still progressing! still improving!! still growing!!!</p>
+
+<p align="center"><sub>Inquiries and questions are always welcome—I'll try my best to answer when I'm available. Still progressing! Still improving!! Still growing!!!</sub></p>
 
 ---
 
