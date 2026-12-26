@@ -7,7 +7,11 @@
     <img src="./typing-cursor.svg" width="530" alt="Typing SVG" />
   </a>
 </p>
-<h4 align="center"><i>Check out my <a href="https://justinallenazucena.vercel.app/">portfolio</a> if you wanna see my projects, certificates, and what I've been up to.</i></h4>
+<h4 align="center">
+  <i>Check out my </i>
+  <img src="./portfolio-pointer.svg" width="28" valign="middle" alt="👉" />
+  <i><a href="https://justinallenazucena.vercel.app/">portfolio</a> if you wanna see my projects, certificates, and what I've been up to.</i>
+</h4>
 
 ---
 
