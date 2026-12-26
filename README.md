@@ -9,7 +9,7 @@
 </p>
 <h4 align="center">
   <i>Check out my </i>
-  <img src="./gemini-svg.svg" width="28" valign="middle" alt="👉" />
+  <img src="./gemini-svg.svg" width="44" valign="middle" alt="👉" />
   <i><a href="https://justinallenazucena.vercel.app/">portfolio</a> if you wanna see my projects, certificates, and what I've been up to.</i>
 </h4>
 
