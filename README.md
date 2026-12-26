@@ -9,8 +9,11 @@
 </p>
 <h4 align="center">
   <i>Check out my </i>
-  <img src="./swipe.gif" width="44" valign="middle" alt="👉" />
-  <i><a href="https://justinallenazucena.vercel.app/">portfolio</a> if you wanna see my projects, certificates, and what I've been up to.</i>
+  <a href="https://justinallenazucena.vercel.app/">
+    <i>portfolio</i>
+    <img src="./swipe.gif" width="28" valign="middle" alt="click" />
+  </a>
+  <i> if you wanna see my projects, certificates, and what I've been up to.</i>
 </h4>
 
 ---
