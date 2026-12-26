@@ -8,12 +8,7 @@
   </a>
 </p>
 <h4 align="center">
-  <i>Check out my </i>
-  <a href="https://justinallenazucena.vercel.app/">
-    <i>portfolio</i>
-    <img src="./swipe.gif" width="28" valign="middle" alt="click" />
-  </a>
-  <i> if you wanna see my projects, certificates, and what I've been up to.</i>
+  <i>Check out my</i> <a href="https://justinallenazucena.vercel.app/"><i>portfolio</i></a> <a href="https://justinallenazucena.vercel.app/"><img src="./swipe.gif" width="28" valign="middle" alt="pointer" /></a> <i>if you wanna see my projects, certificates, and what I've been up to.</i>
 </h4>
 
 ---
